@@ -1,0 +1,58 @@
+AI BUSINESS INTELLIGENCE REPORT
+==================================================
+Rows: 1230
+Columns: 9
+Duplicates: 30
+
+Missing Values
+OrderID: 0
+Date: 0
+Product: 25
+Category: 0
+Region: 26
+Customer: 0
+Quantity: 0
+Sales: 25
+Profit: 0
+
+Statistics
+
+OrderID
+count: 1230.0
+mean: 10598.99756097561
+std: 346.05266698296595
+min: 10000.0
+25%: 10299.25
+50%: 10597.5
+75%: 10898.75
+max: 11199.0
+
+Quantity
+count: 1230.0
+mean: 5.660975609756098
+std: 2.8842078401441773
+min: 1.0
+25%: 3.0
+50%: 6.0
+75%: 8.0
+max: 10.0
+
+Sales
+count: 1205.0
+mean: 44990.017427385894
+std: 65486.50843272855
+min: 1000.0
+25%: 28486.0
+50%: 38609.0
+75%: 48395.0
+max: 874320.0
+
+Profit
+count: 1230.0
+mean: 8662.833333333334
+std: 11173.534804324941
+min: 134.0
+25%: 5051.25
+50%: 7248.0
+75%: 9875.5
+max: 162324.0
