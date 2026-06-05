@@ -4,7 +4,7 @@ import sys
 import os
 
 
-from dashboard.report_generator import ReportGenerator
+from report_generator import ReportGenerator
 
 # Fix Import Path
 ROOT_DIR = os.path.abspath(
